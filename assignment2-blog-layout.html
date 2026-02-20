@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assignment 2 - Blog Layout</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 40px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-areas:
+                "header header header"
+                "nav nav nav"
+                "left main right"
+                "footer footer footer";
+            grid-template-columns: 1fr 2fr 1fr;
+            gap: 10px;
+        }
+
+        header {
+            grid-area: header;
+            background: lightgray;
+            padding: 20px;
+        }
+
+        nav {
+            grid-area: nav;
+            background: lightgreen;
+            padding: 20px;
+        }
+
+        .left {
+            grid-area: left;
+            background: lightblue;
+            padding: 20px;
+        }
+
+        main {
+            grid-area: main;
+            background: white;
+            padding: 20px;
+        }
+
+        .right {
+            grid-area: right;
+            background: lightblue;
+            padding: 20px;
+        }
+
+        footer {
+            grid-area: footer;
+            background: lightgray;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Assignment 2: Blog Layout</h2>
+
+<div class="container">
+    <header>Header</header>
+    <nav>Navigation Menu</nav>
+    <aside class="left">Left Sidebar</aside>
+    <main>Main Content</main>
+    <aside class="right">Right Sidebar</aside>
+    <footer>Footer</footer>
+</div>
+
+</body>
+</html>
